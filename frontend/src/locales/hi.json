@@ -1,0 +1,11 @@
+{
+  "app": { "name": "सुवर्णटेक", "tagline": "सोना। विश्वास। विरासत।" },
+  "nav": { "dashboard": "डैशबोर्ड", "goldLoan": "गोल्ड लोन", "udhar": "उधार", "bill": "बिल", "customers": "ग्राहक", "logout": "लॉगआउट" },
+  "auth": { "login": "एडमिन लॉगिन", "username": "यूज़रनेम", "password": "पासवर्ड", "loginBtn": "लॉगिन करें", "setup": "एडमिन बनाएं" },
+  "customer": { "name": "पूरा नाम", "mobile": "मोबाइल नंबर", "address": "पता", "register": "ग्राहक पंजीकरण", "existing": "मौजूद ग्राहक ✓", "new": "नया ग्राहक — पंजीकरण होगा" },
+  "loan": { "new": "नया गोल्ड लोन", "goldDesc": "सोने का विवरण", "weight": "वजन (ग्राम)", "purity": "शुद्धता", "principal": "लोन राशि (₹)", "interest": "ब्याज दर (% प्रति माह)", "startDate": "शुरू की तारीख", "returnDate": "वापसी की तारीख (वैकल्पिक)", "daysElapsed": "बीते दिन", "monthsElapsed": "बीते महीने", "interestAccrued": "अर्जित ब्याज (₹)", "totalDue": "कुल बकाया (₹)", "addPayment": "भुगतान जोड़ें", "addMoreLoan": "और लोन दें", "closeLoan": "लोन बंद करें" },
+  "udhar": { "new": "नया उधार", "item": "वस्तु का नाम", "amount": "राशि (₹)", "borrowed": "उधार लिया", "repaid": "वापस किया", "balance": "बकाया राशि", "addBorrowed": "और उधार लिया", "addRepaid": "वापस किया", "cleared": "चुकता करें" },
+  "bill": { "new": "नया बिल", "vastu": "वस्तु का नाम", "vajan": "वजन (ग्राम)", "bhav": "भाव (₹/ग्राम)", "majuri": "मजूरी (₹)", "total": "वस्तु कुल", "grandTotal": "महायोग", "gst": "जीएसटी %", "gstAmount": "जीएसटी राशि", "finalAmount": "अंतिम राशि", "addItem": "वस्तु जोड़ें", "payment": "भुगतान तरीका", "exportPdf": "PDF निर्यात" },
+  "status": { "active": "सक्रिय", "closed": "बंद", "overdue": "अतिदेय", "cleared": "चुकता" },
+  "common": { "save": "सहेजें", "cancel": "रद्द करें", "submit": "जमा करें", "search": "खोजें...", "view": "देखें", "delete": "हटाएं", "export": "PDF निर्यात", "note": "नोट", "date": "तारीख", "actions": "कार्रवाई", "amount": "राशि", "balance": "शेष", "history": "लेनदेन इतिहास" }
+}

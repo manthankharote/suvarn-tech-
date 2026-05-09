@@ -1,0 +1,11 @@
+{
+  "app": { "name": "SuvarnaTech", "tagline": "Gold. Trust. Legacy." },
+  "nav": { "dashboard": "Dashboard", "goldLoan": "Gold Loan", "udhar": "Udhar", "bill": "Bill", "customers": "Customers", "logout": "Logout" },
+  "auth": { "login": "Admin Login", "username": "Username", "password": "Password", "loginBtn": "Sign In", "setup": "Setup Admin" },
+  "customer": { "name": "Full Name", "mobile": "Mobile Number", "address": "Address", "register": "Register Customer", "existing": "Existing Customer ✓", "new": "New Customer — will be registered" },
+  "loan": { "new": "New Gold Loan", "goldDesc": "Gold Description", "weight": "Weight (grams)", "purity": "Purity", "principal": "Loan Amount (₹)", "interest": "Interest Rate (% per month)", "startDate": "Start Date", "returnDate": "Expected Return Date (optional)", "daysElapsed": "Days Elapsed", "monthsElapsed": "Months Elapsed", "interestAccrued": "Interest Accrued (₹)", "totalDue": "Total Due (₹)", "addPayment": "Add Payment", "addMoreLoan": "Add More Loan", "closeLoan": "Close Loan / Gold Returned" },
+  "udhar": { "new": "New Udhar", "item": "Item Name", "amount": "Amount (₹)", "borrowed": "Borrowed", "repaid": "Repaid", "balance": "Current Balance", "addBorrowed": "They Took More", "addRepaid": "They Paid Back", "cleared": "Mark Cleared" },
+  "bill": { "new": "New Bill", "vastu": "Vastu (Item Name)", "vajan": "Vajan (Weight g)", "bhav": "Bhav (₹/gram)", "majuri": "Majuri (Making ₹)", "total": "Item Total", "grandTotal": "Grand Total", "gst": "GST %", "gstAmount": "GST Amount", "finalAmount": "Final Amount", "addItem": "Add Item", "payment": "Payment Mode", "exportPdf": "Export PDF" },
+  "status": { "active": "Active", "closed": "Closed", "overdue": "Overdue", "cleared": "Cleared" },
+  "common": { "save": "Save", "cancel": "Cancel", "submit": "Submit", "search": "Search...", "view": "View", "delete": "Delete", "export": "Export PDF", "note": "Note", "date": "Date", "actions": "Actions", "amount": "Amount", "balance": "Balance", "history": "Transaction History" }
+}

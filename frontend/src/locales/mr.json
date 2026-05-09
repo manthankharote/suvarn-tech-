@@ -1,0 +1,11 @@
+{
+  "app": { "name": "सुवर्णटेक", "tagline": "सोने. विश्वास. वारसा." },
+  "nav": { "dashboard": "डॅशबोर्ड", "goldLoan": "सोने कर्ज", "udhar": "उधार", "bill": "बिल", "customers": "ग्राहक", "logout": "लॉगआउट" },
+  "auth": { "login": "अॅडमिन लॉगिन", "username": "वापरकर्तानाव", "password": "पासवर्ड", "loginBtn": "प्रवेश करा", "setup": "अॅडमिन तयार करा" },
+  "customer": { "name": "पूर्ण नाव", "mobile": "मोबाईल नंबर", "address": "पत्ता", "register": "ग्राहक नोंदणी", "existing": "विद्यमान ग्राहक ✓", "new": "नवीन ग्राहक — नोंदणी होईल" },
+  "loan": { "new": "नवीन सोने कर्ज", "goldDesc": "सोन्याचे वर्णन", "weight": "वजन (ग्राम)", "purity": "शुद्धता", "principal": "कर्ज रक्कम (₹)", "interest": "व्याज दर (% प्रति महिना)", "startDate": "सुरुवातीची तारीख", "returnDate": "परतीची तारीख (पर्यायी)", "daysElapsed": "दिवस उलटले", "monthsElapsed": "महिने उलटले", "interestAccrued": "जमा व्याज (₹)", "totalDue": "एकूण थकबाकी (₹)", "addPayment": "पेमेंट जोडा", "addMoreLoan": "अधिक कर्ज द्या", "closeLoan": "कर्ज बंद करा" },
+  "udhar": { "new": "नवीन उधार", "item": "वस्तूचे नाव", "amount": "रक्कम (₹)", "borrowed": "उधार घेतले", "repaid": "परत केले", "balance": "शिल्लक रक्कम", "addBorrowed": "आणखी उधार घेतले", "addRepaid": "परत केले", "cleared": "चुकते करा" },
+  "bill": { "new": "नवीन बिल", "vastu": "वस्तूचे नाव", "vajan": "वजन (ग्राम)", "bhav": "भाव (₹/ग्राम)", "majuri": "मजुरी (₹)", "total": "वस्तू एकूण", "grandTotal": "महायोग", "gst": "जीएसटी %", "gstAmount": "जीएसटी रक्कम", "finalAmount": "अंतिम रक्कम", "addItem": "वस्तू जोडा", "payment": "पेमेंट पद्धत", "exportPdf": "PDF निर्यात" },
+  "status": { "active": "सक्रिय", "closed": "बंद", "overdue": "थकीत", "cleared": "चुकते" },
+  "common": { "save": "जतन करा", "cancel": "रद्द करा", "submit": "सबमिट करा", "search": "शोधा...", "view": "पहा", "delete": "हटवा", "export": "PDF निर्यात", "note": "नोंद", "date": "तारीख", "actions": "क्रिया", "amount": "रक्कम", "balance": "शिल्लक", "history": "व्यवहार इतिहास" }
+}
